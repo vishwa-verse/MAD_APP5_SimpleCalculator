@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#D1000000"
+    android:orientation="vertical"
+    android:padding="20dp"
+    tools:context=".MainActivity">
+
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="Simple Calculator"
+        android:textColor="#00BCD4"
+        android:textSize="40sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/textN1"
+        android:layout_width="179dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100dp"
+        android:backgroundTint="#BA1313"
+        android:hint="Enter Number"
+        android:inputType="number|numberDecimal|numberSigned"
+        android:textColor="#DED9D9"
+        android:textColorHint="#6BDED9D9" />
+
+    <EditText
+        android:id="@+id/textN2"
+        android:layout_width="179dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#BA1313"
+        android:hint="Enter Number"
+        android:inputType="number|numberDecimal|numberSigned"
+        android:textColor="#DED9D9"
+        android:textColorHint="#5FDED9D9" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="20dp">
+
+        <Button
+            android:id="@+id/btnplus"
+            android:layout_width="60sp"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="15dp"
+            android:background="#3F51B5"
+            android:backgroundTint="#3F51B5"
+            android:text="+"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large" />
+
+        <Button
+            android:id="@+id/btnminus"
+            android:layout_width="60sp"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="15dp"
+            android:background="#673AB7"
+            android:backgroundTint="#3F51B5"
+            android:text="-"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large" />
+
+        <Button
+            android:id="@+id/btnmul"
+            android:layout_width="60sp"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="15dp"
+            android:background="#3F51B5"
+            android:text="*"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large" />
+
+        <Button
+            android:id="@+id/btndiv"
+            android:layout_width="60sp"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="15dp"
+            android:background="#3F51B5"
+            android:backgroundTint="#3F51B5"
+            android:text="/"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/textResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"
+        android:background="#D7C9C4"
+        android:text=""
+        android:textAlignment="center"
+        android:textAppearance="@style/TextAppearance.AppCompat.Display2"
+        android:textColor="#382B2B" />
+
+
+</LinearLayout>
